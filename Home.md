@@ -9,6 +9,7 @@ Ideen für Features sind:
 Links/Quellen:
 1. https://de.wikibooks.org/wiki/Mathematik-Glossar:_Graphentheorie
 1. https://www7.in.tum.de/um/courses/ds/ws1314/index.php?category=folien
+1. http://sigmajs.org/
 1. 
 
 Umfang (siehe https://dl.dropboxusercontent.com/u/13563262/lectures/algdatii/html/Blatt02.html)
